@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/NutritionPlatform.Domain/NutritionPlatform.Domain.csproj" />
+  <Project Path="src/NutritionPlatform.Application/NutritionPlatform.Application.csproj" />
+  <Project Path="src/NutritionPlatform.Infrastructure/NutritionPlatform.Infrastructure.csproj" />
+  <Project Path="src/NutritionPlatform.Api/NutritionPlatform.Api.csproj" />
+  <Project Path="tests/NutritionPlatform.UnitTests/NutritionPlatform.UnitTests.csproj" />
+  <Project Path="tests/NutritionPlatform.IntegrationTests/NutritionPlatform.IntegrationTests.csproj" />
+  <Project Path="tests/NutritionPlatform.ArchitectureTests/NutritionPlatform.ArchitectureTests.csproj" />
+</Solution>

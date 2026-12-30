@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../NutritionPlatform.Domain/NutritionPlatform.Domain.csproj" />
+  </ItemGroup>
+</Project>

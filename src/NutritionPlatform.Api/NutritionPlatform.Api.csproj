@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><UserSecretsId>NutritionPlatform-Api-d825501c-6e05-475a-a0b6-c9f0062c74cb</UserSecretsId></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NutritionPlatform.Application/NutritionPlatform.Application.csproj" />
+    <ProjectReference Include="../NutritionPlatform.Infrastructure/NutritionPlatform.Infrastructure.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" />
+  </ItemGroup>
+</Project>
